@@ -1,0 +1,8 @@
+{
+  "name": "sobotec-handwerker-native",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./web",
+    "not_found_handling": "single-page-application"
+  }
+}
